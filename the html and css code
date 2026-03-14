@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+
+<head></head>
+
+<body>
+    <p>A paragraph with the type selector</p>
+    <p id="dark">A paragraph with the ID selectoe</p>
+    <p>A paragraph with the type selector</p>
+</body>
+
+</html>
+
+
+p {
+    background-color: #f3e1cd;
+    font-family: "Open Sans";
+    font-size: 22px;
+    padding: 25px;
+    margin: 0px;
+}
+
+#dark {
+    background-color: black;
+    color: white;
+}
